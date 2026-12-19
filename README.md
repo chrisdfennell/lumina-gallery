@@ -75,6 +75,7 @@ rules:
   "Creative Commons Attribution license (reuse allowed)", and embedding must be allowed.
 - **Credit the uploader** with a `credit` field: their channel name, the video URL and `"license": "CC BY"`.
 - **Never upload video files** to this repo. The entry only links to the video on YouTube.
+- Previews of video loops are frames of the credited video and stay under that video's CC BY license (see the entry's `credit`); CC0 covers everything else here.
 - No music videos, text overlays, ads or vlogs: scenery only.
 
 ## Rules
@@ -85,3 +86,7 @@ rules:
   shader code readable so reviewers (and users) can see what it does.
 - SFW only. PRs with obfuscated code or inappropriate content will be declined.
 - `preview` images live in this repo's `previews/` folder and are made by Lumina (see Previews above).
+
+## License
+
+This repo is shared under CC0 (see `LICENSE`). Previews of video loops are frames of the credited video and stay under that video's CC BY license (see the entry's `credit`); CC0 covers everything else here.

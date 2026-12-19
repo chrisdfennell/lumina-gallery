@@ -19,3 +19,4 @@
 - [ ] The YouTube page shows "Creative Commons Attribution license (reuse allowed)" and embedding is allowed
 - [ ] `credit` names the uploader, links the video and says `"license": "CC BY"`
 - [ ] Scenery only (no music, text overlays or ads), and no video file is added to this repo
+- [ ] I understand: Previews of video loops are frames of the credited video and stay under that video's CC BY license (see the entry's `credit`); CC0 covers everything else here.

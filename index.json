@@ -342,7 +342,7 @@
     {
       "name": "Ember constellation",
       "author": "chrisdfennell",
-      "description": "A dense constellation with red-orange lines, brightened so they stand out.",
+      "description": "A dense constellation with faint warm lines, brightened so they stand out.",
       "category": "space",
       "item": {
         "type": "web",
