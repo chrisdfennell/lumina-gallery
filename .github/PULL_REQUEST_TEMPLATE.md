@@ -11,7 +11,7 @@
 - [ ] `category` is one of `cozy`, `tech`, `nature`, `space`, `holiday`; `season` (if any) is one of `newyear`, `valentines`, `halloween`, `holiday`, `winter`, `spring`, `summer`, `fall`
 - [ ] Portable content only — no local file paths
 - [ ] SFW, and any `shaderCode` is readable (no obfuscation)
-- [ ] Preview rendered by Lumina (`node scripts/render-previews.js --gallery <this repo>`), and the new file in `previews/` is committed
+- [ ] Preview rendered by Lumina (`node scripts/render-previews.js --gallery <this repo>`), and the new file in `previews/` is committed (not needed for visualizer or online-source entries)
 - [ ] `node scripts/check-gallery.js <this repo>/index.json` (from a Lumina checkout) prints no problems
 
 ### Video loops only

@@ -627,6 +627,97 @@
         "vignette": 20
       },
       "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/harvest-flow.webp"
+    },
+    {
+      "name": "Rainy cabin window",
+      "author": "chrisdfennell",
+      "description": "A three-hour video loop of rain on the pines outside a cozy cabin window; shows the clock.",
+      "category": "cozy",
+      "credit": {
+        "name": "Dream Cottage Ambience",
+        "url": "https://www.youtube.com/watch?v=dh6jq_5givg",
+        "license": "CC BY"
+      },
+      "item": {
+        "type": "youtube",
+        "name": "Rainy Cabin Window",
+        "videoId": "dh6jq_5givg",
+        "url": "https://www.youtube.com/watch?v=dh6jq_5givg"
+      },
+      "look": {
+        "vignette": 25
+      },
+      "widgets": {
+        "clock": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/rainy-cabin-window.webp"
+    },
+    {
+      "name": "Crackling fireplace",
+      "author": "chrisdfennell",
+      "description": "An eight-hour video loop of a wide modern fireplace, warmed up a little.",
+      "category": "cozy",
+      "season": "winter",
+      "credit": {
+        "name": "Exquisite Fireplace",
+        "url": "https://www.youtube.com/watch?v=2Q6e4U2r1xM",
+        "license": "CC BY"
+      },
+      "item": {
+        "type": "youtube",
+        "name": "Crackling Fireplace",
+        "videoId": "2Q6e4U2r1xM",
+        "url": "https://www.youtube.com/watch?v=2Q6e4U2r1xM"
+      },
+      "look": {
+        "grade": "warm",
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/crackling-fireplace.webp"
+    },
+    {
+      "name": "Ocean waves on rocks",
+      "author": "chrisdfennell",
+      "description": "A three-hour video loop of waves breaking on rocks.",
+      "category": "nature",
+      "credit": {
+        "name": "Sleep Relax Sounds",
+        "url": "https://www.youtube.com/watch?v=Privy17nTks",
+        "license": "CC BY"
+      },
+      "item": {
+        "type": "youtube",
+        "name": "Ocean Waves on Rocks",
+        "videoId": "Privy17nTks",
+        "url": "https://www.youtube.com/watch?v=Privy17nTks"
+      },
+      "look": {
+        "saturation": 110,
+        "vignette": 20
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/ocean-waves-on-rocks.webp"
+    },
+    {
+      "name": "Red ring nebula",
+      "author": "chrisdfennell",
+      "description": "A three-hour video loop drifting past a red ring nebula, with extra stars on top.",
+      "category": "space",
+      "credit": {
+        "name": "ALIVE SCREENS - Motion Backgrounds and Video Loops",
+        "url": "https://www.youtube.com/watch?v=PDGFO4q0zSE",
+        "license": "CC BY"
+      },
+      "item": {
+        "type": "youtube",
+        "name": "Red Ring Nebula",
+        "videoId": "PDGFO4q0zSE",
+        "url": "https://www.youtube.com/watch?v=PDGFO4q0zSE"
+      },
+      "look": {
+        "overlay": "stars",
+        "overlayIntensity": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/red-ring-nebula.webp"
     }
   ]
 }

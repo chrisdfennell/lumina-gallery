@@ -41,7 +41,7 @@ optionally, widgets). Entries are grouped by vibe, and seasonal ones also show u
 | `description` | yes | One plain line about what it looks like (up to 200 characters). |
 | `category` | yes | The vibe it's listed under: `cozy`, `tech` (Gaming & tech), `nature`, `space` or `holiday` (Holiday & winter). |
 | `item` | yes | The wallpaper, exactly as in your `.lumina` file. |
-| `preview` | yes | Added for you when you render previews (see below). |
+| `preview` | yes, except visualizer and online-source entries | Added for you when you render previews (see below). |
 | `season` | no | Puts it in "In season" for part of the year: `newyear`, `valentines`, `halloween`, `holiday`, `winter`, `spring`, `summer` or `fall`. |
 | `look` | no | The look settings from a scene export (brightness, saturation, blur, speed, overlay, grade, vignette, grain and so on). Makes the entry a scene. |
 | `widgets` | no | Which widgets to turn on, as `true` flags only: `clock`, `seconds`, `date`, `weather`, `stats`, `graphs`, `nowplaying`, `battery`, `net`, `countdown`. Positions, colors and locations stay the user's own. |
@@ -61,6 +61,10 @@ The first command renders a small WebP into `previews/` for every entry that has
 and fills in its URL. The second checks every entry and prints anything that needs fixing. Commit
 both `index.json` and the new file in `previews/`. If your entry renders blank, change its look
 (brightness usually helps) rather than adding a picture by hand.
+
+The audio visualizer and online sources get no preview: a still of the visualizer is blank without
+music, and one of an online source would re-host someone else's photo. YouTube previews are rendered
+from a few seconds of the video, fetched for the render and deleted right after.
 
 ## Video loops
 
