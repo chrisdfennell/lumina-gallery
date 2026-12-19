@@ -6,55 +6,627 @@
       "name": "Aurora Borealis",
       "author": "chrisdfennell",
       "description": "Flowing northern lights — the classic Lumina shader.",
-      "item": { "type": "web", "name": "Aurora Borealis", "shaderPreset": "aurora", "options": {} }
+      "category": "nature",
+      "item": {
+        "type": "web",
+        "name": "Aurora Borealis",
+        "shaderPreset": "aurora",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/aurora-borealis.webp"
     },
     {
       "name": "Synthwave Horizon",
       "author": "chrisdfennell",
       "description": "Retro sun and neon grid. Pairs well with the audio-reactive effect.",
-      "item": { "type": "web", "name": "Synthwave Horizon", "shaderPreset": "synthwave", "options": {} }
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Synthwave Horizon",
+        "shaderPreset": "synthwave",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/synthwave-horizon.webp"
     },
     {
       "name": "Deep Nebula",
       "author": "chrisdfennell",
       "description": "Slow-drifting clouds of interstellar gas.",
-      "item": { "type": "web", "name": "Deep Nebula", "shaderPreset": "nebula", "options": {} }
+      "category": "space",
+      "item": {
+        "type": "web",
+        "name": "Deep Nebula",
+        "shaderPreset": "nebula",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/deep-nebula.webp"
     },
     {
       "name": "Pool Caustics",
       "author": "chrisdfennell",
       "description": "Sunlight rippling through water.",
-      "item": { "type": "web", "name": "Pool Caustics", "shaderPreset": "caustics", "options": {} }
+      "category": "nature",
+      "item": {
+        "type": "web",
+        "name": "Pool Caustics",
+        "shaderPreset": "caustics",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/pool-caustics.webp"
     },
     {
       "name": "Night Sky Constellation",
       "author": "chrisdfennell",
       "description": "Stars that connect as they drift — calm and subtle.",
-      "item": { "type": "web", "name": "Night Sky Constellation", "canvasPreset": "constellation", "options": { "density": 140, "hue": 210 } }
+      "category": "space",
+      "item": {
+        "type": "web",
+        "name": "Night Sky Constellation",
+        "canvasPreset": "constellation",
+        "options": {
+          "density": 140,
+          "hue": 210
+        }
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/night-sky-constellation.webp"
     },
     {
       "name": "Festival Fireworks",
       "author": "chrisdfennell",
       "description": "Continuous fireworks over a dark sky.",
-      "item": { "type": "web", "name": "Festival Fireworks", "canvasPreset": "fireworks", "options": {} }
+      "category": "holiday",
+      "item": {
+        "type": "web",
+        "name": "Festival Fireworks",
+        "canvasPreset": "fireworks",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/festival-fireworks.webp"
     },
     {
       "name": "Rain on Glass",
       "author": "chrisdfennell",
       "description": "Raindrops beading and running down your screen.",
-      "item": { "type": "web", "name": "Rain on Glass", "canvasPreset": "rainglass", "options": {} }
+      "category": "cozy",
+      "item": {
+        "type": "web",
+        "name": "Rain on Glass",
+        "canvasPreset": "rainglass",
+        "options": {}
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/rain-on-glass.webp"
     },
     {
       "name": "Music Bars",
       "author": "chrisdfennell",
       "description": "The system-audio visualizer, ready to apply.",
-      "item": { "type": "viz", "name": "Music Bars", "vizStyle": "bars" }
+      "category": "tech",
+      "item": {
+        "type": "viz",
+        "name": "Music Bars",
+        "vizStyle": "bars"
+      }
     },
     {
       "name": "Fresh Landscapes",
       "author": "chrisdfennell",
       "description": "A rotating stream of landscape wallpapers from Wallhaven (SFW).",
-      "item": { "type": "online", "name": "Fresh Landscapes", "provider": "wallhaven", "query": "landscape", "categories": "100", "intervalMin": 30 }
+      "category": "nature",
+      "item": {
+        "type": "online",
+        "name": "Fresh Landscapes",
+        "provider": "wallhaven",
+        "query": "landscape",
+        "categories": "100",
+        "intervalMin": 30
+      }
+    },
+    {
+      "name": "Candlelit hearth",
+      "author": "chrisdfennell",
+      "description": "A low amber fire with film grain and a heavy vignette; shows the clock.",
+      "category": "cozy",
+      "item": {
+        "type": "web",
+        "name": "Candlelit Hearth",
+        "canvasPreset": "fireplace",
+        "options": {
+          "intensity": 3,
+          "hue": 32
+        }
+      },
+      "look": {
+        "grade": "vintage",
+        "grain": 12,
+        "vignette": 55
+      },
+      "widgets": {
+        "clock": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/candlelit-hearth.webp"
+    },
+    {
+      "name": "Stormy window",
+      "author": "chrisdfennell",
+      "description": "Heavy rain on glass in black and white, with extra rain falling in front; shows the clock and weather.",
+      "category": "cozy",
+      "item": {
+        "type": "web",
+        "name": "Stormy Window",
+        "canvasPreset": "rainglass",
+        "options": {
+          "intensity": 9
+        }
+      },
+      "look": {
+        "grade": "noir",
+        "brightness": 130,
+        "overlay": "rain",
+        "overlayIntensity": 35,
+        "vignette": 35
+      },
+      "widgets": {
+        "clock": true,
+        "weather": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/stormy-window.webp"
+    },
+    {
+      "name": "Warm white lights",
+      "author": "chrisdfennell",
+      "description": "A few strands of warm white bulbs with a soft vignette, for any time of year.",
+      "category": "cozy",
+      "item": {
+        "type": "web",
+        "name": "Warm White Lights",
+        "canvasPreset": "stringlights",
+        "options": {
+          "palette": "warm",
+          "count": 14
+        }
+      },
+      "look": {
+        "vignette": 30,
+        "grain": 8
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/warm-white-lights.webp"
+    },
+    {
+      "name": "Amber terminal",
+      "author": "chrisdfennell",
+      "description": "An amber CRT terminal with scanline grain; shows CPU and memory stats with graphs.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Amber Terminal",
+        "shaderPreset": "crt",
+        "options": {
+          "tint": "amber",
+          "speed": 80
+        }
+      },
+      "look": {
+        "grain": 20,
+        "vignette": 45
+      },
+      "widgets": {
+        "stats": true,
+        "graphs": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/amber-terminal.webp"
+    },
+    {
+      "name": "Blueprint circuit",
+      "author": "chrisdfennell",
+      "description": "A dense blue circuit board with pulses running along the traces; shows system and network stats.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Blueprint Circuit",
+        "canvasPreset": "circuit",
+        "options": {
+          "density": 9,
+          "hue": 205
+        }
+      },
+      "look": {
+        "grade": "cool",
+        "vignette": 25
+      },
+      "widgets": {
+        "stats": true,
+        "net": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/blueprint-circuit.webp"
+    },
+    {
+      "name": "Purple life",
+      "author": "chrisdfennell",
+      "description": "Conway's Game of Life in small purple cells, running a little faster than default.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Purple Life",
+        "canvasPreset": "gameoflife",
+        "options": {
+          "cell": 8,
+          "hue": 280,
+          "speed": 8
+        }
+      },
+      "look": {
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/purple-life.webp"
+    },
+    {
+      "name": "Muted plasma",
+      "author": "chrisdfennell",
+      "description": "The plasma shader slowed down and desaturated, so it pulses to your music without shouting.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Muted Plasma",
+        "shaderPreset": "plasma",
+        "options": {
+          "speed": 60
+        }
+      },
+      "look": {
+        "saturation": 45,
+        "brightness": 85,
+        "vignette": 30,
+        "audioReactive": 50
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/muted-plasma.webp"
+    },
+    {
+      "name": "Red alert hex",
+      "author": "chrisdfennell",
+      "description": "A red honeycomb grid with larger cells than default; the glow follows your music.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Red Alert Hex",
+        "canvasPreset": "hexgrid",
+        "options": {
+          "cell": 24,
+          "hue": 0
+        }
+      },
+      "look": {
+        "vignette": 40,
+        "audioReactive": 50
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/red-alert-hex.webp"
+    },
+    {
+      "name": "Violet nebula",
+      "author": "chrisdfennell",
+      "description": "The nebula shader slowed down, cooled and saturated into deep violet.",
+      "category": "space",
+      "item": {
+        "type": "web",
+        "name": "Violet Nebula",
+        "shaderPreset": "nebula",
+        "options": {
+          "speed": 60
+        }
+      },
+      "look": {
+        "grade": "cool",
+        "saturation": 140,
+        "vignette": 40
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/violet-nebula.webp"
+    },
+    {
+      "name": "Starfield rush",
+      "author": "chrisdfennell",
+      "description": "The starfield at double speed in a cool tint, nudged along by your music.",
+      "category": "space",
+      "item": {
+        "type": "web",
+        "name": "Starfield Rush",
+        "shaderPreset": "starfield",
+        "options": {
+          "speed": 200
+        }
+      },
+      "look": {
+        "grade": "cool",
+        "audioReactive": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/starfield-rush.webp"
+    },
+    {
+      "name": "Ember constellation",
+      "author": "chrisdfennell",
+      "description": "A dense constellation with red-orange lines, brightened so they stand out.",
+      "category": "space",
+      "item": {
+        "type": "web",
+        "name": "Ember Constellation",
+        "canvasPreset": "constellation",
+        "options": {
+          "density": 200,
+          "hue": 10
+        }
+      },
+      "look": {
+        "brightness": 170,
+        "saturation": 160,
+        "vignette": 20
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/ember-constellation.webp"
+    },
+    {
+      "name": "Grand finale",
+      "author": "chrisdfennell",
+      "description": "Fireworks at the highest rate, brightened, with the clock and seconds for counting down to midnight.",
+      "category": "holiday",
+      "season": "newyear",
+      "item": {
+        "type": "web",
+        "name": "Grand Finale",
+        "canvasPreset": "fireworks",
+        "options": {
+          "rate": 10
+        }
+      },
+      "look": {
+        "grade": "warm",
+        "brightness": 170,
+        "saturation": 140
+      },
+      "widgets": {
+        "clock": true,
+        "seconds": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/grand-finale.webp"
+    },
+    {
+      "name": "Rose lava lamp",
+      "author": "chrisdfennell",
+      "description": "A rose-pink lava lamp moving slowly, for Valentine's Day.",
+      "category": "cozy",
+      "season": "valentines",
+      "item": {
+        "type": "web",
+        "name": "Rose Lava Lamp",
+        "shaderPreset": "lavalamp",
+        "options": {
+          "hue": 340,
+          "speed": 70
+        }
+      },
+      "look": {
+        "brightness": 110,
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/rose-lava-lamp.webp"
+    },
+    {
+      "name": "Witch fire",
+      "author": "chrisdfennell",
+      "description": "A tall green fire with grain and deep shadows, for Halloween.",
+      "category": "cozy",
+      "season": "halloween",
+      "item": {
+        "type": "web",
+        "name": "Witch Fire",
+        "canvasPreset": "fireplace",
+        "options": {
+          "intensity": 8,
+          "hue": 110
+        }
+      },
+      "look": {
+        "grain": 15,
+        "vignette": 55
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/witch-fire.webp"
+    },
+    {
+      "name": "Candy cane lights",
+      "author": "chrisdfennell",
+      "description": "Red and white string lights with snow falling; shows the clock and date.",
+      "category": "holiday",
+      "season": "holiday",
+      "item": {
+        "type": "web",
+        "name": "Candy Cane Lights",
+        "canvasPreset": "stringlights",
+        "options": {
+          "palette": "candy",
+          "count": 32
+        }
+      },
+      "look": {
+        "overlay": "snow",
+        "overlayIntensity": 45,
+        "vignette": 25
+      },
+      "widgets": {
+        "clock": true,
+        "date": true
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/candy-cane-lights.webp"
+    },
+    {
+      "name": "Ice lights",
+      "author": "chrisdfennell",
+      "description": "Icy blue string lights in a heavier snowfall, tinted cool.",
+      "category": "holiday",
+      "season": "winter",
+      "item": {
+        "type": "web",
+        "name": "Ice Lights",
+        "canvasPreset": "stringlights",
+        "options": {
+          "palette": "ice",
+          "count": 18
+        }
+      },
+      "look": {
+        "overlay": "snow",
+        "overlayIntensity": 60,
+        "grade": "cool"
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/ice-lights.webp"
+    },
+    {
+      "name": "Aurora snowfall",
+      "author": "chrisdfennell",
+      "description": "Slow northern lights with snow falling in front.",
+      "category": "holiday",
+      "season": "winter",
+      "item": {
+        "type": "web",
+        "name": "Aurora Snowfall",
+        "shaderPreset": "aurora",
+        "options": {
+          "speed": 60
+        }
+      },
+      "look": {
+        "overlay": "snow",
+        "overlayIntensity": 50,
+        "grade": "cool",
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/aurora-snowfall.webp"
+    },
+    {
+      "name": "Spring showers",
+      "author": "chrisdfennell",
+      "description": "Light rain on glass in brighter colors, with cherry blossoms drifting past.",
+      "category": "nature",
+      "season": "spring",
+      "item": {
+        "type": "web",
+        "name": "Spring Showers",
+        "canvasPreset": "rainglass",
+        "options": {
+          "intensity": 4
+        }
+      },
+      "look": {
+        "grade": "vibrant",
+        "brightness": 130,
+        "overlay": "sakura",
+        "overlayIntensity": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/spring-showers.webp"
+    },
+    {
+      "name": "Spring flow",
+      "author": "chrisdfennell",
+      "description": "A cool-colored flow field with cherry blossoms falling through it.",
+      "category": "nature",
+      "season": "spring",
+      "item": {
+        "type": "web",
+        "name": "Spring Flow",
+        "canvasPreset": "flowfield",
+        "options": {
+          "palette": "cool",
+          "density": 1100
+        }
+      },
+      "look": {
+        "grade": "vibrant",
+        "brightness": 150,
+        "overlay": "sakura",
+        "overlayIntensity": 35
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/spring-flow.webp"
+    },
+    {
+      "name": "Firefly pines",
+      "author": "chrisdfennell",
+      "description": "The pine forest on a summer night, full of fireflies.",
+      "category": "nature",
+      "season": "summer",
+      "item": {
+        "type": "web",
+        "name": "Firefly Pines",
+        "shaderPreset": "pines",
+        "options": {
+          "speed": 60
+        }
+      },
+      "look": {
+        "overlay": "fireflies",
+        "overlayIntensity": 55,
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/firefly-pines.webp"
+    },
+    {
+      "name": "Summer ocean",
+      "author": "chrisdfennell",
+      "description": "The ocean at sunset, brightened and saturated for summer.",
+      "category": "nature",
+      "season": "summer",
+      "item": {
+        "type": "web",
+        "name": "Summer Ocean",
+        "shaderPreset": "ocean",
+        "options": {
+          "speed": 70
+        }
+      },
+      "look": {
+        "grade": "vibrant",
+        "brightness": 115
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/summer-ocean.webp"
+    },
+    {
+      "name": "Autumn contours",
+      "author": "chrisdfennell",
+      "description": "Copper topographic lines with falling leaves and a vintage tint.",
+      "category": "nature",
+      "season": "fall",
+      "item": {
+        "type": "web",
+        "name": "Autumn Contours",
+        "shaderPreset": "topo",
+        "options": {
+          "hue": 25,
+          "speed": 60
+        }
+      },
+      "look": {
+        "overlay": "leaves",
+        "overlayIntensity": 40,
+        "grade": "vintage"
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/autumn-contours.webp"
+    },
+    {
+      "name": "Harvest flow",
+      "author": "chrisdfennell",
+      "description": "A warm flow field in reds and golds with a few leaves falling.",
+      "category": "nature",
+      "season": "fall",
+      "item": {
+        "type": "web",
+        "name": "Harvest Flow",
+        "canvasPreset": "flowfield",
+        "options": {
+          "palette": "warm",
+          "density": 1100
+        }
+      },
+      "look": {
+        "brightness": 150,
+        "overlay": "leaves",
+        "overlayIntensity": 30,
+        "vignette": 20
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/harvest-flow.webp"
     }
   ]
 }
