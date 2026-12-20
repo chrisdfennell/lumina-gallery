@@ -718,6 +718,253 @@
         "overlayIntensity": 30
       },
       "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/red-ring-nebula.webp"
+    },
+    {
+      "name": "Love songs",
+      "author": "chrisdfennell",
+      "description": "A turntable spinning a pink record under a warm lamp, with drifting petals.",
+      "category": "cozy",
+      "season": "valentines",
+      "item": {
+        "type": "web",
+        "name": "Vinyl",
+        "canvasPreset": "vinyl",
+        "options": {
+          "hue": 340
+        }
+      },
+      "look": {
+        "grade": "warm",
+        "grain": 12,
+        "vignette": 30,
+        "overlay": "sakura",
+        "overlayIntensity": 20
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/love-songs.webp"
+    },
+    {
+      "name": "Witching hour",
+      "author": "chrisdfennell",
+      "description": "Pixel-art night under an orange sky and a big moon, with embers in the air.",
+      "category": "cozy",
+      "season": "halloween",
+      "item": {
+        "type": "web",
+        "name": "Pixel Sky",
+        "shaderPreset": "pixelsky",
+        "options": {
+          "hue": 20
+        }
+      },
+      "look": {
+        "overlay": "embers",
+        "overlayIntensity": 30,
+        "vignette": 35
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/witching-hour.webp"
+    },
+    {
+      "name": "Blossom night",
+      "author": "chrisdfennell",
+      "description": "Pixel-art night in plum and pink, with cherry petals falling.",
+      "category": "nature",
+      "season": "spring",
+      "item": {
+        "type": "web",
+        "name": "Pixel Sky",
+        "shaderPreset": "pixelsky",
+        "options": {
+          "hue": 300
+        }
+      },
+      "look": {
+        "overlay": "sakura",
+        "overlayIntensity": 45,
+        "vignette": 20
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/blossom-night.webp"
+    },
+    {
+      "name": "Pixel snowfall",
+      "author": "chrisdfennell",
+      "description": "Pixel-art winter night in teal, with snow falling past the cabin.",
+      "category": "holiday",
+      "season": "winter",
+      "item": {
+        "type": "web",
+        "name": "Pixel Sky",
+        "shaderPreset": "pixelsky",
+        "options": {
+          "hue": 200
+        }
+      },
+      "look": {
+        "overlay": "snow",
+        "overlayIntensity": 75,
+        "grade": "cool"
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/pixel-snowfall.webp"
+    },
+    {
+      "name": "Graphite sketch",
+      "author": "chrisdfennell",
+      "description": "Technical drawings traced in pencil on cream drafting paper.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Blueprint",
+        "canvasPreset": "blueprint",
+        "options": {
+          "palette": "paper"
+        }
+      },
+      "look": {
+        "grain": 10
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/graphite-sketch.webp"
+    },
+    {
+      "name": "Night schematic",
+      "author": "chrisdfennell",
+      "description": "Cyan schematics drawn on a dark sheet, faster with the music.",
+      "category": "tech",
+      "item": {
+        "type": "web",
+        "name": "Blueprint",
+        "canvasPreset": "blueprint",
+        "options": {
+          "palette": "night"
+        }
+      },
+      "look": {
+        "audioReactive": 40,
+        "vignette": 35
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/night-schematic.webp"
+    },
+    {
+      "name": "Blue hour globe",
+      "author": "chrisdfennell",
+      "description": "A snow globe with a violet evening sky inside, on a dim table.",
+      "category": "holiday",
+      "season": "winter",
+      "item": {
+        "type": "web",
+        "name": "Snow Globe",
+        "shaderPreset": "snowglobe",
+        "options": {
+          "hue": 265
+        }
+      },
+      "look": {
+        "grade": "cool",
+        "brightness": 115,
+        "vignette": 35
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/blue-hour-globe.webp"
+    },
+    {
+      "name": "Starlit campfire",
+      "author": "chrisdfennell",
+      "description": "A campfire under summer stars, with fireflies over the clearing.",
+      "category": "nature",
+      "season": "summer",
+      "item": {
+        "type": "web",
+        "name": "Campfire",
+        "canvasPreset": "campfire",
+        "options": {}
+      },
+      "look": {
+        "overlay": "fireflies",
+        "overlayIntensity": 40
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/starlit-campfire.webp"
+    },
+    {
+      "name": "Harvest campfire",
+      "author": "chrisdfennell",
+      "description": "A campfire on a fall night, with leaves blowing through the light.",
+      "category": "cozy",
+      "season": "fall",
+      "item": {
+        "type": "web",
+        "name": "Campfire",
+        "canvasPreset": "campfire",
+        "options": {}
+      },
+      "look": {
+        "overlay": "leaves",
+        "overlayIntensity": 35,
+        "grade": "warm",
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/harvest-campfire.webp"
+    },
+    {
+      "name": "Snowy city window",
+      "author": "chrisdfennell",
+      "description": "Snow falling past a window over the city at night.",
+      "category": "holiday",
+      "season": "winter",
+      "item": {
+        "type": "web",
+        "name": "City Rain",
+        "shaderPreset": "cityrain",
+        "options": {
+          "hue": 210,
+          "density": 3
+        }
+      },
+      "look": {
+        "overlay": "snow",
+        "overlayIntensity": 40,
+        "grade": "cool"
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/snowy-city-window.webp"
+    },
+    {
+      "name": "Teal jellies",
+      "author": "chrisdfennell",
+      "description": "A few teal jellyfish drifting slowly in deep water.",
+      "category": "nature",
+      "item": {
+        "type": "web",
+        "name": "Deep Sea",
+        "shaderPreset": "deepsea",
+        "options": {
+          "hue": 185,
+          "density": 4,
+          "speed": 80
+        }
+      },
+      "look": {
+        "vignette": 30
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/teal-jellies.webp"
+    },
+    {
+      "name": "Champagne bokeh",
+      "author": "chrisdfennell",
+      "description": "Gold out-of-focus lights and stars for New Year's Eve.",
+      "category": "holiday",
+      "season": "newyear",
+      "item": {
+        "type": "web",
+        "name": "Bokeh",
+        "canvasPreset": "bokeh",
+        "options": {
+          "hue": 45
+        }
+      },
+      "look": {
+        "overlay": "stars",
+        "overlayIntensity": 35,
+        "grade": "warm",
+        "brightness": 150,
+        "saturation": 120
+      },
+      "preview": "https://raw.githubusercontent.com/chrisdfennell/lumina-gallery/main/previews/champagne-bokeh.webp"
     }
   ]
 }
