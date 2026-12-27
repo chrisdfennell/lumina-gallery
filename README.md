@@ -1,5 +1,7 @@
 # 🌌 Lumina Community Gallery
 
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/lumina-gallery.svg)](https://github.com/chrisdfennell/lumina-gallery)
+
 Shared wallpaper presets and scenes for [Lumina Live Wallpaper](https://github.com/chrisdfennell/lumina).
 The app's **Gallery** button reads `index.json` from this repo and installs entries in one click.
 
